@@ -1,7 +1,6 @@
 import time
 import sys
 import os
-import mimetypes
 from google import genai
 from google.genai.types import GenerateVideosConfig, Image
 import mimetypes
